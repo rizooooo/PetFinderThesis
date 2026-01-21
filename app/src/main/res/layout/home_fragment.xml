@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com"
+    xmlns:android.support.v7.cardview="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="v6.petfinder.com.petfinderv6.MainActivity"
+    android:id="@+id/container"
+    tools:ignore="MergeRootFrame"
+    >
+
+
+    <android.support.v7.widget.CardView
+        android:foreground="?android:attr/selectableItemBackground"
+        android:clickable="true"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginBottom="5dp"
+        android:layout_marginTop="2dp"
+        android.support.v7.cardview:cardCornerRadius="0dp"
+        android.support.v7.cardview:cardElevation="1dp"
+        android:layout_height="match_parent"
+        android:id="@+id/card_view_home"
+        android:layout_width="fill_parent"
+        android:layout_alignParentTop="true"
+
+        android:layout_weight="5"
+        >
+
+        <android.support.design.widget.FloatingActionButton
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android.support.v7.cardview:fabSize="mini"
+            android.support.v7.cardview:srcCompat="@drawable/address"
+            android:id="@+id/btnViewNumbers"
+            android:layout_weight="5" />
+
+        <ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+
+            android:weightSum="1">
+            <ImageView
+                android:id="@+id/imageViewPic"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:src="@drawable/pawhome"
+                android:layout_gravity="top|center"
+                />
+
+            <EditText
+                android:id="@+id/txtNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="12345678900"
+                android:layout_margin="0dp"
+android:layout_gravity="center"
+                android:selectAllOnFocus="false"
+                android:clickable="false"
+                android:focusable="false"
+                android:textStyle="normal|bold"
+                android:textSize="16sp"
+                android:layout_below="@+id/imageView4"
+                android:textAlignment="center"
+                android:enabled="false"
+                android:inputType="number" />
+
+            <!--<LinearLayout-->
+                <!--android:layout_height="wrap_content" android:orientation="horizontal"-->
+                <!--android:layout_width="fill_parent"-->
+                <!--android:weightSum="1">-->
+                <!--<ImageButton-->
+                    <!--android:layout_width="wrap_content"-->
+                    <!--android:layout_height="wrap_content"-->
+                    <!--android:src="@drawable/ic_tabone" />-->
+                <!--<ImageButton-->
+                    <!--android:layout_width="wrap_content"-->
+                    <!--android:layout_height="wrap_content"-->
+                    <!--android:src="@drawable/ic_tabone" />-->
+                <!--<EditText android:text="@+id/EditText01"-->
+                    <!--android:id="@+id/EditText01"-->
+                    <!--android:layout_height="wrap_content"-->
+                    <!--android:layout_weight="1"-->
+                    <!--android:layout_width="fill_parent"-->
+                    <!--android:textAlignment="center"-->
+                    <!--tools:text=" 09059343957">-->
+                <!--</EditText>-->
+
+                <!--<ImageButton-->
+                    <!--android:layout_width="wrap_content"-->
+                    <!--android:layout_height="wrap_content"-->
+                    <!--android:src="@drawable/edit" />-->
+                <!--<ImageButton-->
+                    <!--android:layout_width="wrap_content"-->
+                    <!--android:layout_height="wrap_content"-->
+                    <!--android:src="@drawable/ic_tabone" />-->
+                <!--&lt;!&ndash;<Button android:text="@+id/Button01"&ndash;&gt;-->
+                    <!--&lt;!&ndash;android:id="@+id/Button01"&ndash;&gt;-->
+                    <!--&lt;!&ndash;android:layout_width="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;android:layout_height="wrap_content">&ndash;&gt;-->
+                <!--&lt;!&ndash;</Button>&ndash;&gt;-->
+
+            <!--</LinearLayout>-->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Device Number"
+                android:textStyle="normal|bold"
+                android:id="@+id/lbldeviceNo"
+                android:textSize="14sp"
+                android:textAlignment="center" />
+
+            <Button
+                android:text="Notify Family and Friends"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/btnNotify"
+                android:textAlignment="center"
+                android:layout_gravity="center"
+                 />
+
+
+        </LinearLayout>
+</ScrollView>
+    </android.support.v7.widget.CardView>
+
+    <android.support.v7.widget.CardView
+        android:foreground="?android:attr/selectableItemBackground"
+        android:clickable="true"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:id="@+id/card_view_stats"
+        android:layout_marginBottom="5dp"
+        android.support.v7.cardview:cardCornerRadius="5dp"
+        android.support.v7.cardview:cardElevation="5dp"
+        android:layout_height="match_parent"
+        android:layout_width="fill_parent"
+        android:layout_alignParentTop="true"
+        android:layout_alignStart="@+id/card_view_stats"
+        android:layout_weight="4">
+
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+
+            >
+
+
+            <TextView
+                android:text="Pet Stats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/textView"
+                android:textAlignment="center" />
+
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="3dp"
+        android:layout_marginRight="3dp"
+        android:layout_marginBottom="3dp"
+        >
+                <TableRow  android:layout_width="0dp">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_weight="1"
+                        android:padding="3dip" />
+
+                </TableRow>
+                <LinearLayout  android:layout_width="0dp">
+                    <ImageView
+                        android:src="@drawable/clock"
+                        android:layout_height="30dp"
+                        android:layout_width="30dp" />
+                    <TextView
+                        android:text="Time Recently Found"
+                        android:gravity="center"
+                        android:layout_height="wrap_content"
+                        android:layout_width="wrap_content"
+                        android:padding="3dip"
+                        android:textAppearance="@style/TextAppearance.AppCompat"
+                        android:textAlignment="viewStart" />
+                    <TextView
+                        android:layout_height="wrap_content"
+                        android:layout_width="wrap_content"
+                        android:text="      "
+                        android:padding="3dip"
+                        android:textAlignment="viewStart"
+                        />
+                    <TextView
+                        android:layout_height="wrap_content"
+                        android:layout_width="wrap_content"
+                        android:gravity="right"
+                        android:padding="3dip"
+                        android:textAlignment="viewStart"
+                        android:textStyle="normal|bold"
+                        android:textSize="12sp"
+                        android:id="@+id/txtDateTime" />
+
+
+                </LinearLayout>
+                <TableRow  android:layout_width="0dp">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_weight="1"
+                        android:padding="3dip" />
+
+                </TableRow>
+                <TableRow  android:layout_width="0dp">
+                    <ImageView
+                        android:src="@drawable/credits"
+                        android:layout_height="30dp"
+                        android:layout_width="30dp" />
+                    <TextView
+                        android:text="Credits Cost"
+                        android:gravity="center"
+                        android:padding="3dip"
+                        android:textAppearance="@style/TextAppearance.AppCompat"
+                        android:textAlignment="viewStart" />
+                    <TextView
+                        android:layout_weight="1"
+                        android:text="2"
+                        android:gravity="right"
+                        android:padding="3dip"
+                        android:textAlignment="center"
+                        android:textStyle="normal|bold"
+                        android:id="@+id/txtCreditsCost" />
+                    <TextView
+                        android:layout_weight="1"
+                        android:gravity="right"
+                        android:padding="3dip" />
+                </TableRow>
+                <TableRow  android:layout_width="0dp">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_weight="1"
+                        android:padding="3dip" />
+
+                </TableRow>
+                <TableRow  android:layout_width="0dp">
+                    <ImageView
+                        android:src="@drawable/success"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp" />
+                    <TextView
+                        android:text="Pet Located Successfully"
+                        android:gravity="center"
+                        android:padding="3dip"
+                        android:textAppearance="@style/TextAppearance.AppCompat"
+                        android:textAlignment="viewStart" />
+                    <TextView
+                        android:layout_weight="1"
+                        android:text="2"
+                        android:gravity="right"
+                        android:padding="3dip"
+                        android:textAlignment="center"
+                        android:textStyle="normal|bold"
+                        android:id="@+id/txtSuccess" />
+                    <TextView
+                        android:layout_weight="1"
+                        android:gravity="right"
+                        android:padding="3dip" />
+                </TableRow>
+                <TableRow  android:layout_width="0dp">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_weight="1"
+                        android:padding="3dip" />
+
+                </TableRow>
+                <TableRow  android:layout_width="0dp">
+                    <ImageView
+                        android:src="@drawable/failed"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp" />
+                    <TextView
+                        android:text="Pet Located Failed"
+                        android:gravity="center"
+                        android:padding="3dip"
+                        android:textAppearance="@style/TextAppearance.AppCompat"
+                        android:textAlignment="viewStart" />
+                    <TextView
+                        android:layout_weight="1"
+                        android:text="2"
+                        android:gravity="right"
+                        android:padding="3dip"
+                        android:textAlignment="center"
+                        android:textStyle="normal|bold"
+                        android:id="@+id/txtFail" />
+                    <TextView
+                        android:layout_weight="1"
+                        android:gravity="right"
+                        android:padding="3dip" />
+                </TableRow>
+                <TableRow  android:layout_width="0dp">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_weight="1"
+                        android:padding="3dip" />
+
+                </TableRow>
+        <LinearLayout  android:layout_width="0dp"
+            android:weightSum="1">
+            <ImageView
+                android:src="@drawable/address"
+                android:layout_width="30dp"
+                android:layout_height="30dp" />
+            <TextView
+                android:text="Pet Recently Found"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="3dip"
+                android:textAppearance="@style/TextAppearance.AppCompat"
+                android:textAlignment="viewStart"
+                 />
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                android:text="         "
+                android:padding="3dip"
+                android:textAlignment="viewStart"
+                 />
+
+            <TextView
+                android:layout_height="wrap_content"
+                android:layout_width="wrap_content"
+                android:text="third"
+                android:padding="3dip"
+                android:textAlignment="viewStart"
+                android:id="@+id/txtAddressRecent"
+                android:fontFamily="sans-serif-condensed"
+                android:textStyle="normal|bold" />
+        </LinearLayout>
+        <TableRow  android:layout_width="0dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_weight="1"
+                android:padding="3dip" />
+
+        </TableRow>
+
+    </TableLayout>
+            </ScrollView>
+
+
+        </LinearLayout>
+
+    </android.support.v7.widget.CardView>
+
+
+</LinearLayout>

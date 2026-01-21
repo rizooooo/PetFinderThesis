@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Pet Finder</string>
+    <string name="Home">Home</string>
+    <string name="TrackPet">Track Pet</string>
+    <string name="PetLogs">Pet Logs</string>
+    <string name="favoritos">Favoritos</string>
+    <string name="perfil">Perfil</string>
+    <string name="defaultNum">09059343957</string>
+    <string name="title_activity_maps">Map</string>
+</resources>

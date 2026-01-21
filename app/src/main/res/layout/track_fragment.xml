@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:background="@color/colorPrimaryDark"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <com.google.android.gms.maps.MapView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/map"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true" />
+
+    <android.support.design.widget.FloatingActionButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        app:fabSize="mini"
+        app:backgroundTint="@color/colorWhite"
+        android:layout_gravity="bottom|center"
+        app:srcCompat="@drawable/zoomout"
+        android:id="@+id/btnZoomOut"
+        android:layout_marginBottom="19dp"
+        android:layout_above="@+id/btnTrack"
+        android:layout_alignEnd="@+id/btnTrack" />
+
+    <android.support.design.widget.FloatingActionButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        app:fabSize="mini"
+        app:backgroundTint="@color/colorWhite"
+        android:layout_gravity="bottom|start"
+        app:srcCompat="@drawable/zoomin"
+        android:id="@+id/btnZoomIn"
+        android:layout_marginBottom="57dp"
+        android:layout_alignBottom="@+id/btnZoomOut"
+        android:layout_alignStart="@+id/btnZoomOut" />
+
+    <android.support.design.widget.FloatingActionButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        app:fabSize="mini"
+        app:backgroundTint="@color/colorWhite"
+        android:layout_gravity="bottom|center"
+        app:srcCompat="@drawable/earth"
+        android:id="@+id/btnEarth"
+        android:layout_marginTop="17dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true" />
+
+    <android.support.design.widget.FloatingActionButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        app:fabSize="normal"
+        app:backgroundTint="@color/colorWhite"
+        android:layout_gravity="bottom|end"
+        app:srcCompat="@drawable/track"
+        android:id="@+id/btnTrack"
+        android:layout_marginBottom="12dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true" />
+
+
+</RelativeLayout>
